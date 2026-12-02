@@ -1,0 +1,48 @@
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.keypad button {
+    height: 63px;
+    background: var(--button);
+    color: var(--text);
+    border-radius: 11px;
+    font-size: 19px;
+    border: none;
+}
+
+.scientific-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.scientific-grid button {
+    height: 40px;
+    background: var(--panel);
+    color: var(--accent);
+    border: none;
+    border-radius: 9px;
+}
+
+/* Calculation display */
+
+/* Calculator display text */
+
+#expression {
+    color: #94a3b8 !important;
+}
+
+#result {
+    color: #ffffff !important;
+}
+html[data-theme="light"] #result.result {
+    color: #ffffff !important;
+}
+
+html[data-theme="dark"] #result.result {
+    color: #ffffff !important;
+}

@@ -1,0 +1,62 @@
+
+@media (max-width: 760px) {
+    .workspace {
+        grid-template-columns: 1fr;
+    }
+
+    .history-panel {
+        min-height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .app-container {
+        width: 95%;
+        padding-top: 20px;
+    }
+
+    .app-header {
+        padding-bottom: 18px;
+    }
+
+    .brand h1 {
+        font-size: 14px;
+    }
+
+    .brand p {
+        font-size: 8px;
+    }
+
+    .brand-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .calculator-panel,
+    .history-panel {
+        padding: 17px;
+        border-radius: 15px;
+    }
+
+    .calculator-heading h2 {
+        font-size: 18px;
+    }
+
+    .mode-badge {
+        font-size: 8px;
+        padding: 7px;
+    }
+
+    .keypad {
+        gap: 7px;
+    }
+
+    .keypad button {
+        height: 56px;
+        font-size: 17px;
+    }
+
+    .scientific-grid {
+        gap: 7px;
+    }
+}

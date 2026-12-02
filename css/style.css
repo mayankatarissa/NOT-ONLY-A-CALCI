@@ -1,0 +1,295 @@
+:root {
+    font-family: Inter, "Segoe UI", sans-serif;
+    color: #f1f5f9;
+    background: #0b1018;
+
+    --bg: #0b1018;
+    --panel: #151d29;
+    --button: #222d3b;
+    --accent: #18c9e8;
+    --text: #f1f5f9;
+    --muted: #8492a6;
+    --border: #293547;
+    --operator: #243e55;
+}
+
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Inter, "Segoe UI", sans-serif;
+}
+
+button, select {
+    font: inherit;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:focus-visible,
+select:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+/* Main Container */
+.app-container {
+    width: min(1150px, 92%);
+    margin: 0 auto;
+    padding: 35px 0 20px;
+}
+
+/* Header */
+.app-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--border);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.brand-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    background: var(--accent);
+    color: #07151c;
+    border-radius: 14px;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.brand h1 {
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.brand p,
+.section-label {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 1.8px;
+    margin-top: 5px;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icon-button {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: var(--panel);
+    color: var(--text);
+    font-size: 19px;
+}
+
+.icon-button:hover {
+    background: var(--button-hover);
+}
+
+/* Workspace */
+.workspace {
+    padding-top: 35px;
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(260px, 0.8fr);
+    gap: 24px;
+}
+
+.calculator-panel,
+.history-panel {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 26px;
+}
+
+/* Headings */
+.calculator-heading,
+.history-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.calculator-heading h2,
+.history-heading h2 {
+    font-size: 21px;
+    margin-top: 8px;
+}
+
+.mode-badge {
+    color: var(--accent);
+    background: #12313d;
+    padding: 8px 11px;
+    border-radius: 8px;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+/* Calculator Display */
+.display-panel {
+    min-height: 145px;
+    margin: 25px 0 18px;
+    padding: 22px;
+    border-radius: 14px;
+    background: #0e1520;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.expression {
+    color: var(--muted);
+    font-size: 17px;
+    min-height: 25px;
+    overflow-wrap: anywhere;
+}
+
+.result {
+    color: var(--text);
+    font-size: clamp(30px, 5vw, 43px);
+    font-weight: 700;
+    margin-top: 10px;
+    overflow-wrap: anywhere;
+}
+
+.error-message {
+    color: #fb7185;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+/* History */
+.text-button {
+    background: transparent;
+    color: var(--accent);
+    font-size: 12px;
+}
+
+.history-list {
+    margin-top: 25px;
+}
+
+.empty-history {
+    text-align: center;
+    padding: 55px 10px;
+    color: var(--muted);
+}
+
+.empty-history span {
+    display: block;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.empty-history p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.empty-history small {
+    display: block;
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+/* Settings */
+.settings-dialog {
+    width: min(380px, 90%);
+    margin: auto;
+    padding: 25px;
+    background: var(--panel);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+
+.settings-dialog::backdrop {
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.settings-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.settings-dialog label {
+    display: block;
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.settings-dialog select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* Footer */
+.app-footer {
+    text-align: center;
+    padding: 28px 0 0;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.app-footer span {
+    color: var(--accent);
+}
+
+/* Light Theme */
+
+:root[data-theme="light"] {
+    --bg: #f1f5f9;
+    --panel: #ffffff;
+    --button: #e2e8f0;
+    --accent: #0891b2;
+    --text: #0f172a;
+}
+
+/* Theme transition */
+
+body,
+.calculator-panel,
+.history-panel,
+button {
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease;
+}
+
+/* Calculator result theme fix */
+
+/* Result text - theme support */
