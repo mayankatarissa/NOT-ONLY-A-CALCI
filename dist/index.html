@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NOT ONLY A CALCI - A modern scientific calculator.">
+    <title>NOT ONLY A CALCI</title>
+
+  <script type="module" crossorigin src="/assets/index-Pjio1HC_.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-BpZ9NDns.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!-- Header -->
+        <header class="app-header">
+            <div class="brand">
+                <div class="brand-icon">∑</div>
+                <div>
+                    <h1>NOT ONLY A CALCI</h1>
+                    <p>YOUR SMART CALCULATION SPACE</p>
+                </div>
+            </div>
+
+            <div class="header-actions">
+                <button id="themeToggle" class="icon-button" aria-label="Toggle theme">☾</button>
+                <button id="settingsToggle" class="icon-button" aria-label="Settings">⚙</button>
+            </div>
+        </header>
+
+        <!-- Main Workspace -->
+        <main class="workspace">
+
+            <!-- Calculator -->
+            <section class="calculator-panel">
+
+                <div class="calculator-heading">
+                    <div>
+                        <span class="section-label">CALCULATOR</span>
+                        <h2>Let's calculate.</h2>
+                    </div>
+                    <span class="mode-badge">SCIENTIFIC MODE</span>
+                </div>
+
+                <!-- Display -->
+                <div class="display-panel">
+                    <div id="expression" class="expression">0</div>
+                    <div id="result" class="result">0</div>
+                    <div id="errorMessage" class="error-message" role="alert"></div>
+                </div>
+
+                <!-- Scientific Buttons -->
+                <div class="scientific-grid">
+                    <button data-action="square">x²</button>
+                    <button data-action="sqrt">√x</button>
+                    <button data-action="power">xʸ</button>
+                    <button data-action="percentage">%</button>
+                    <button data-action="sign">±</button>
+                    <button data-action="leftParen">(</button>
+                    <button data-action="rightParen">)</button>
+                    <button data-action="clear-entry">CE</button>
+                </div>
+
+                <!-- Main Keypad -->
+                <div class="keypad">
+                    <button class="utility" data-action="clear">AC</button>
+                    <button class="utility" data-action="delete">DEL</button>
+                    <button class="operator" data-value="%">%</button>
+                    <button class="operator" data-value="/">÷</button>
+
+                    <button data-value="7">7</button>
+                    <button data-value="8">8</button>
+                    <button data-value="9">9</button>
+                    <button class="operator" data-value="*">×</button>
+
+                    <button data-value="4">4</button>
+                    <button data-value="5">5</button>
+                    <button data-value="6">6</button>
+                    <button class="operator" data-value="-">−</button>
+
+                    <button data-value="1">1</button>
+                    <button data-value="2">2</button>
+                    <button data-value="3">3</button>
+                    <button class="operator" data-value="+">+</button>
+
+                    <button data-action="sign">±</button>
+                    <button data-value="0">0</button>
+                    <button data-value=".">.</button>
+                    <button class="equals" data-action="calculate">=</button>
+                </div>
+
+            </section>
+
+            <!-- History -->
+            <aside class="history-panel">
+                <div class="history-heading">
+                    <div>
+                        <span class="section-label">YOUR ACTIVITY</span>
+                        <h2>History</h2>
+                    </div>
+                    <button id="clearHistory" class="text-button">Clear all</button>
+                </div>
+
+                <div id="historyList" class="history-list">
+                    <div class="empty-history">
+                        <span>◷</span>
+                        <p>No calculations yet</p>
+                        <small>Your calculations will appear here.</small>
+                    </div>
+                </div>
+            </aside>
+
+        </main>
+
+        <!-- Settings Dialog -->
+        <dialog id="settingsDialog" class="settings-dialog">
+            <div class="settings-heading">
+                <h2>Settings</h2>
+                <button id="closeSettings" class="icon-button" aria-label="Close settings">✕</button>
+            </div>
+
+            <label for="precision">Decimal precision</label>
+            <select id="precision">
+                <option value="2">2 decimal places</option>
+                <option value="4">4 decimal places</option>
+                <option value="6">6 decimal places</option>
+                <option value="10">10 decimal places</option>
+            </select>
+        </dialog>
+
+        <footer class="app-footer">
+            <p>NOT ONLY A CALCI <span>•</span> Built for curious minds.</p>
+        </footer>
+
+    </div>
+
+
+</body>
+</html>

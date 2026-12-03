@@ -46,3 +46,10 @@ html[data-theme="light"] #result.result {
 html[data-theme="dark"] #result.result {
     color: #ffffff !important;
 }
+#errorMessage {
+    display: block;
+    color: #ef4444;
+    font-size: 13px;
+    min-height: 18px;
+    margin-top: 8px;
+}
